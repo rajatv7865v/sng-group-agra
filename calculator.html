@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Budget &amp; Timeline Estimator — SNG Infra Tech Pvt Ltd</title>
+  <meta name="description"
+    content="Interactive land development and civil construction cost calculator for Uttar Pradesh. Estimate budgets for townships, roads, municipal parks, food courts, and adventure parks.">
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <meta name="theme-color" content="#0C1E16">
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="wrap topbar-content">
+      <div class="topbar-left">
+        <span class="topbar-badge">Class A Govt Registered</span>
+        <span>ISO 9001:2015 &amp; 45001:2018 Certified Civil EPC Contractor</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+916398741359" class="topbar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          +91 63987 41359
+        </a>
+        <a href="mailto:info@snginfratech.com" class="topbar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          info@snginfratech.com
+        </a>
+        <span>Agra &amp; Lucknow, UP</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand-logo" aria-label="SNG Infra Tech Pvt Ltd">
+        <img src="logo.png" alt="SNG Infra Tech Pvt Ltd" width="200">
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="tenders.html" class="nav-link">Govt Tenders</a></li>
+          <li><a href="calculator.html" class="nav-link active">Cost Estimator</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">Get a Quote</a>
+        <button class="burger-btn" id="burgerBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-text">
+        <span class="brand-name">SNG INFRA TECH</span>
+        <span class="brand-sub">Civil &amp; Infra EPC</span>
+      </div>
+      <button class="drawer-close" id="drawerClose">&times;</button>
+    </div>
+    <div class="drawer-nav">
+      <a href="index.html" class="drawer-link">Home</a>
+      <a href="about.html" class="drawer-link">About Us</a>
+      <a href="services.html" class="drawer-link">What We Build</a>
+      <a href="projects.html" class="drawer-link">Projects Portfolio</a>
+      <a href="tenders.html" class="drawer-link">Government Tenders</a>
+      <a href="calculator.html" class="drawer-link active">Project Cost Estimator</a>
+      <a href="contact.html" class="drawer-link">Contact &amp; RFPs</a>
+    </div>
+    <div style="padding-top:1.5rem;display:flex;flex-direction:column;gap:0.75rem;">
+      <a href="tel:+916398741359" class="btn btn-gold"
+        style="width:100%;display:flex;align-items:center;justify-content:center;gap:0.5rem;">
+        <svg class="icon-phone-svg" viewBox="0 0 24 24">
+          <path
+            d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+        </svg>
+        Call: +91 63987 41359
+      </a>
+      <a href="https://wa.me/916398741359?text=Hello%20SNG%20Infra%20Tech,%20I%20used%20the%20cost%20estimator%20and%20would%20like%20to%20discuss%20a%20project."
+        class="btn btn-wa" style="width:100%;display:flex;align-items:center;justify-content:center;gap:0.5rem;">
+        <svg class="icon-wa-svg" viewBox="0 0 24 24">
+          <path
+            d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.587 1.961.94 2.796.94 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.767-5.769-5.767zm0 10.378c-.808 0-1.636-.264-2.311-.692l-.165-.105-1.716.45.458-1.674-.114-.182a4.606 4.606 0 0 1-.703-2.409c.001-2.544 2.07-4.613 4.615-4.613 2.544 0 4.614 2.069 4.614 4.613 0 2.544-2.07 4.612-4.614 4.612zm2.535-3.469c-.139-.07-.824-.447-.963-.517-.139-.07-.24-.105-.341.07-.101.175-.391.492-.48.593-.089.102-.178.115-.317.045s-.588-.217-1.12-.691c-.414-.369-.693-.825-.774-.965-.082-.14-.009-.215.061-.284.063-.062.139-.163.208-.244.07-.082.093-.139.139-.232.046-.093.023-.175-.012-.244s-.341-.822-.468-1.126c-.123-.296-.249-.256-.341-.261l-.291-.005c-.101 0-.265.038-.404.189s-.532.52-.532 1.268.544 1.47 1.47 1.47z" />
+        </svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="hero-section" style="padding-bottom:3.5rem;">
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="hero-tag">Civil Engineering &amp; Development Estimator</div>
+          <h1 class="hero-title">Instant preliminary <span>budget &amp; timeline</span> calculator.</h1>
+          <div class="hero-rule"></div>
+          <p class="hero-lede">Plan your capital expenditure with our real-time estimation model calibrated to UP PWD
+            schedules, prevailing material rates, and turnkey EPC delivery benchmarks.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATOR INTERFACE -->
+    <section class="calculator-section" style="padding-top:0;">
+      <div class="wrap">
+        <div class="calc-card">
+          <div class="calc-grid">
+
+            <!-- Left Config -->
+            <div class="calc-left">
+              <div class="calc-field-group">
+                <label class="calc-label">1. Select Project Category</label>
+                <div class="calc-pills">
+                  <div class="calc-pill-opt active" data-cat="township">Township / Plotted Colony</div>
+                  <div class="calc-pill-opt" data-cat="roads">Roads &amp; Civil Infra</div>
+                  <div class="calc-pill-opt" data-cat="park">Public Landscaped Park</div>
+                  <div class="calc-pill-opt" data-cat="foodcourt">Commercial Food Court</div>
+                  <div class="calc-pill-opt" data-cat="adventure">Adventure / Eco-Park</div>
+                </div>
+              </div>
+
+              <div class="calc-field-group">
+                <div class="calc-range-header">
+                  <span>2. Area / Scale: <b id="calcAreaVal">8</b> <span id="calcUnitLabel">Acres</span></span>
+                  <span style="font-size:0.85rem;color:#A6B8AC">Drag slider to scale</span>
+                </div>
+                <div class="calc-range-wrapper">
+                  <input type="range" class="calc-slider" id="calcAreaSlider" min="1" max="50" value="8" step="1">
+                </div>
+              </div>
+
+              <div class="calc-field-group">
+                <label class="calc-label">3. Select Infrastructure Elements</label>
+                <div class="calc-addons-grid">
+                  <label class="calc-checkbox-label">
+                    <input type="checkbox" class="calc-addon-check" data-cost-factor="0.12" checked>
+                    <span>Boundary Wall &amp; Gated Security</span>
+                  </label>
+                  <label class="calc-checkbox-label">
+                    <input type="checkbox" class="calc-addon-check" data-cost-factor="0.15" checked>
+                    <span>Underground Drainage &amp; STP</span>
+                  </label>
+                  <label class="calc-checkbox-label">
+                    <input type="checkbox" class="calc-addon-check" data-cost-factor="0.10" checked>
+                    <span>LED Streetlights &amp; Transformers</span>
+                  </label>
+                  <label class="calc-checkbox-label">
+                    <input type="checkbox" class="calc-addon-check" data-cost-factor="0.08" checked>
+                    <span>Horticulture &amp; Drip Irrigation</span>
+                  </label>
+                  <label class="calc-checkbox-label">
+                    <input type="checkbox" class="calc-addon-check" data-cost-factor="0.10">
+                    <span>Commercial Entry Plaza / Kiosks</span>
+                  </label>
+                  <label class="calc-checkbox-label">
+                    <input type="checkbox" class="calc-addon-check" data-cost-factor="0.06">
+                    <span>CCTV &amp; Boom Barriers</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Results -->
+            <div class="calc-result-panel">
+              <div>
+                <div class="calc-res-head">
+                  <span class="calc-res-title">Estimated EPC Project Budget</span>
+                  <div class="calc-price-est" id="calcPriceEst">₹4.25 Cr <span>(Estimated)</span></div>
+                  <div class="calc-timeline-est" id="calcTimelineEst">Est. Duration: 14 Months</div>
+                </div>
+
+                <div class="calc-res-title" style="margin-bottom:0.8rem">Itemized Cost Apportionment</div>
+                <ul class="calc-breakdown-list">
+                  <li class="calc-breakdown-item">
+                    <span>Civil Earthworks &amp; Pavements:</span>
+                    <b id="calcCivilCost">₹2.34 Cr</b>
+                  </li>
+                  <li class="calc-breakdown-item">
+                    <span>Utilities, Power &amp; Drainage:</span>
+                    <b id="calcInfraCost">₹1.28 Cr</b>
+                  </li>
+                  <li class="calc-breakdown-item">
+                    <span>Authority QA/QC &amp; Project Management:</span>
+                    <b id="calcApprovalsCost">₹0.63 Cr</b>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <a href="contact.html" class="btn btn-primary" style="width:100%">Book Site Survey &amp; Detailed
+                  BOQ</a>
+                <p style="font-size:0.75rem;color:#8B9C91;margin-top:0.6rem;text-align:center">Estimates are indicative
+                  and calibrated against standard UP PWD Schedule of Rates.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTIMATION FAQ -->
+    <section class="intro-section">
+      <div class="wrap">
+        <div class="sec-head center">
+          <div class="eyebrow">Estimation FAQ</div>
+          <h2 class="h2">How we structure project costing.</h2>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>What factors influence the final civil budget on site?</span>
+              <span class="faq-toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              Soil bearing capacity (SBC), depth of groundwater table, existing ground contours (cut/fill earthmoving
+              volume), and proximity to quarry aggregate sources are the primary variables determined during our
+              physical survey.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Are material price fluctuations factored into our contracts?</span>
+              <span class="faq-toggle-icon">+</span>
+            </div>
+            <div class="faq-answer">
+              We offer both fixed-price EPC contracts and milestone-linked payment schedules aligned with verified
+              Measurement Book (MB) recordings to provide financial transparency and budget certainty.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.png" alt="SNG Infra Tech">
+          <p class="footer-desc">SNG Infra Tech Pvt Ltd — Civil EPC, Plotted Townships, Public Parks &amp; Leisure
+            Destinations.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Corporate Office</h5>
+          <p style="font-size:0.88rem;line-height:1.7;color:#8E9F94;">B-187, Ansal Town, Bagda, Baroli Aheer, Shamsabad
+            Road, Agra, UP - 282001<br>Helpline: +91 63987 41359 / +91 78009 18881<br>Email: info@snginfratech.com</p>
+        </div>
+        <div class="footer-col">
+          <h5>Certifications</h5>
+          <p style="font-size:0.85rem;color:#8E9F94;">Class A Civil Contractor<br>ISO 9001:2015 (QMS)<br>ISO 45001:2018
+            (OHSMS)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SNG Infra Tech Pvt Ltd. All rights reserved.</span>
+        <span>Designed &amp; Developed by <a href="https://sharkwaveinfo.com/" target="_blank" rel="noopener"
+            class="dev-credit">Sharkkwave Infotech Pvt Ltd</a></span>
+        <span>Agra &amp; Lucknow, UP</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK ACTIONS (CALL & WHATSAPP) -->
+  <div class="floating-actions" id="floatingActions">
+    <a href="tel:+916398741359" class="btn-float-call" aria-label="Call SNG Infra Tech">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+      </svg>
+      <span class="btn-float-text">Call: +91 63987 41359</span>
+    </a>
+    <a href="https://wa.me/916398741359?text=Hello%20SNG%20Infra%20Tech,%20I%20used%20the%20Cost%20Estimator%20and%20would%20like%20a%20detailed%20BOQ%20quote."
+      class="btn-float-wa" target="_blank" rel="noopener" aria-label="WhatsApp Quick Chat">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.587 1.961.94 2.796.94 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.767-5.769-5.767zm0 10.378c-.808 0-1.636-.264-2.311-.692l-.165-.105-1.716.45.458-1.674-.114-.182a4.606 4.606 0 0 1-.703-2.409c.001-2.544 2.07-4.613 4.615-4.613 2.544 0 4.614 2.069 4.614 4.613 0 2.544-2.07 4.612-4.614 4.612zm2.535-3.469c-.139-.07-.824-.447-.963-.517-.139-.07-.24-.105-.341.07-.101.175-.391.492-.48.593-.089.102-.178.115-.317.045s-.588-.217-1.12-.691c-.414-.369-.693-.825-.774-.965-.082-.14-.009-.215.061-.284.063-.062.139-.163.208-.244.07-.082.093-.139.139-.232.046-.093.023-.175-.012-.244s-.341-.822-.468-1.126c-.123-.296-.249-.256-.341-.261l-.291-.005c-.101 0-.265.038-.404.189s-.532.52-.532 1.268.544 1.47 1.47 1.47z" />
+      </svg>
+      <span class="btn-float-text">WhatsApp</span>
+    </a>
+    <button class="btn-scroll-top" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
