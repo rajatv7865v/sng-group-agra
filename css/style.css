@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SNG INFRA TECH PVT LTD — CORE DESIGN SYSTEM & STYLESHEET
+   SNG INFRA TECH (OPC) PVT. LTD. — CORE DESIGN SYSTEM & STYLESHEET
    Typography: Poppins (Google Fonts)
    Palette: Forest Emerald, Signal Amber, Imperial Gold, Warm Canvas
    ========================================================================== */
@@ -1877,3 +1877,240 @@ section {
     align-items: stretch;
   }
 }
+
+/* ==========================================================================
+   DIRECTOR SHOWCASE CARD (ABOUT US)
+   ========================================================================== */
+.director-card-wrap {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.director-card {
+  background: var(--white);
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  box-shadow: 0 16px 40px -10px rgba(7, 21, 14, 0.12);
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.director-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 50px -12px rgba(7, 21, 14, 0.18);
+}
+
+.director-media {
+  position: relative;
+  background: linear-gradient(145deg, #07150E, #145934);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  min-height: 440px;
+}
+
+.director-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  display: block;
+}
+
+.director-card:hover .director-img {
+  transform: scale(1.03);
+}
+
+.director-badge {
+  position: absolute;
+  bottom: 1.2rem;
+  left: 1.2rem;
+  background: rgba(7, 21, 14, 0.88);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(232, 170, 45, 0.45);
+  color: #FFF;
+  padding: 0.45rem 0.95rem;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #25D366;
+  box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  animation: pulseDot 2s infinite;
+}
+
+@keyframes pulseDot {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+.director-body {
+  padding: 2.5rem 2.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #FFFFFF;
+}
+
+.director-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--amber);
+  margin-bottom: 0.35rem;
+}
+
+.director-name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+  margin-bottom: 0.3rem;
+}
+
+.director-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--moss);
+  margin-bottom: 1rem;
+}
+
+.director-rule {
+  width: 50px;
+  height: 3px;
+  background: var(--amber);
+  border-radius: 2px;
+  margin-bottom: 1.2rem;
+}
+
+.director-bio {
+  font-size: 0.93rem;
+  color: var(--stone);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.director-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.8rem;
+  padding: 1rem 1.2rem;
+  background: var(--paper);
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+.d-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.d-stat-icon {
+  font-size: 1.35rem;
+  flex-shrink: 0;
+}
+
+.d-stat-item strong {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--ink);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.d-stat-item small {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--stone);
+  line-height: 1.2;
+}
+
+.director-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-call-director {
+  background: var(--amber);
+  color: #FFF !important;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  transition: var(--transition);
+  box-shadow: 0 4px 14px var(--amber-glow);
+}
+
+.btn-call-director:hover {
+  background: var(--amber-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px var(--amber-glow);
+}
+
+.btn-wa-director {
+  background: #145934;
+  color: #FFF !important;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.btn-wa-director:hover {
+  background: #1D7A47;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 860px) {
+  .director-card {
+    grid-template-columns: 1fr;
+  }
+  .director-media {
+    min-height: 380px;
+    max-height: 460px;
+  }
+  .director-body {
+    padding: 2rem 1.5rem;
+  }
+  .director-stats {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+}
+

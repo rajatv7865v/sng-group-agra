@@ -1,5 +1,5 @@
 /**
- * SNG INFRA TECH PVT LTD — MAIN INTERACTIVE SCRIPT
+ * SNG INFRA TECH (OPC) PVT. LTD. — MAIN INTERACTIVE SCRIPT
  * Handles mobile drawer, project estimator calculator, portfolio filters,
  * FAQ accordions, skyline links, modals, and dynamic inquiries.
  */
