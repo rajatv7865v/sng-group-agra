@@ -1,5 +1,5 @@
 /**
- * SNG INFRA TECH (OPC) PVT. LTD. — MAIN INTERACTIVE SCRIPT
+ * SNGINFRA TECH OPC PVT LTD — MAIN INTERACTIVE SCRIPT
  * Handles mobile drawer, project estimator calculator, portfolio filters,
  * FAQ accordions, skyline links, modals, and dynamic inquiries.
  */
@@ -270,7 +270,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (newsletterForm) {
     newsletterForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      alert('Thank you for subscribing to SNG Infra Tech updates and quarterly project briefs.');
+      alert('Thank you for subscribing to SNGINFRA TECH OPC PVT LTD updates and quarterly project briefs.');
       newsletterForm.reset();
     });
   }
