@@ -181,8 +181,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const filterVal = btn.dataset.filter;
       projectCards.forEach(card => {
-        const cardCat = card.dataset.category;
-        if (filterVal === 'all' || cardCat === filterVal) {
+        const cardCat = card.dataset.category || '';
+        const cats = cardCat.split(/\s+/);
+        if (filterVal === 'all' || cardCat === filterVal || cats.includes(filterVal)) {
           card.style.display = 'flex';
           setTimeout(() => { card.style.opacity = '1'; card.style.transform = 'translateY(0)'; }, 10);
         } else {
