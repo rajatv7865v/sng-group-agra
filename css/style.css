@@ -382,6 +382,23 @@ button, input, select, textarea {
 .nav-link:hover::after, .nav-link.active::after {
   width: 100%;
 }
+.nav-new {
+  display: inline-block;
+  margin-left: 0.3rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  line-height: 1.5;
+  background: var(--amber);
+  color: #FFF;
+  padding: 0 0.4rem;
+  border-radius: var(--radius-pill);
+  vertical-align: middle;
+  letter-spacing: 0.04em;
+}
+@media (min-width: 1025px) and (max-width: 1320px) {
+  .nav-links { gap: 1.1rem; }
+  .nav-link { font-size: 0.86rem; }
+}
 
 .header-actions {
   display: flex;

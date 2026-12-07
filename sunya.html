@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunya — Hospital Management App by SNG Group | SNGINFRA TECH OPC PVT LTD</title>
+  <meta name="description"
+    content="Sunya by SNG Group: book hospital beds and OPD appointments, order medicines, find hospitals, check blood bank stock, request ambulances and book lab tests. Complete hospital management system for hospitals.">
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <meta name="theme-color" content="#0C1E16">
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="wrap topbar-content">
+      <div class="topbar-left">
+        <span class="topbar-badge">Class A Govt Registered</span>
+        <span>ISO 9001:2015 &amp; 45001:2018 Certified Civil EPC Contractor</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+916398741359" class="topbar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          +91 63987 41359
+        </a>
+        <a href="mailto:tenders@snginfratech.com" class="topbar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          tenders@snginfratech.com
+        </a>
+        <span>Agra &amp; Lucknow, UP</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand-logo" aria-label="SNGINFRA TECH OPC PVT LTD">
+        <img src="logo.png" alt="SNGINFRA TECH OPC PVT LTD" width="200">
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="tenders.html" class="nav-link">Govt Tenders</a></li>
+          <li><a href="calculator.html" class="nav-link">Cost Estimator</a></li>
+          <li><a href="sunya.html" class="nav-link active">Sunya<span class="nav-new">NEW</span></a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#earlyAccess" class="btn btn-primary btn-sm">Early Access</a>
+        <button class="burger-btn" id="burgerBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-text">
+        <span class="brand-name">SNGINFRA TECH</span>
+        <span class="brand-sub">Civil &amp; Infra EPC</span>
+      </div>
+      <button class="drawer-close" id="drawerClose">&times;</button>
+    </div>
+    <div class="drawer-nav">
+      <a href="index.html" class="drawer-link">Home</a>
+      <a href="about.html" class="drawer-link">About Us</a>
+      <a href="services.html" class="drawer-link">What We Build</a>
+      <a href="projects.html" class="drawer-link">Projects Portfolio</a>
+      <a href="tenders.html" class="drawer-link">Government Tenders</a>
+      <a href="calculator.html" class="drawer-link">Project Cost Estimator</a>
+      <a href="sunya.html" class="drawer-link active">Sunya Health App <span class="nav-new">NEW</span></a>
+      <a href="contact.html" class="drawer-link">Contact &amp; RFPs</a>
+    </div>
+    <div style="padding-top:1.5rem;display:flex;flex-direction:column;gap:0.75rem;">
+      <a href="tel:+916398741359" class="btn btn-gold"
+        style="width:100%;display:flex;align-items:center;justify-content:center;gap:0.5rem;">
+        <svg class="icon-phone-svg" viewBox="0 0 24 24">
+          <path
+            d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+        </svg>
+        Call: +91 63987 41359
+      </a>
+      <a href="https://wa.me/916398741359?text=Hello%20SNGINFRA%20TECH%20OPC%20PVT%20LTD,%20I%20would%20like%20to%20enquire%20about%20Government%20Tenders%20and%20Joint%20Ventures."
+        class="btn-wa" target="_blank" rel="noopener"
+        style="width:100%;display:flex;align-items:center;justify-content:center;gap:0.5rem;">
+        <svg class="icon-wa-svg" viewBox="0 0 24 24">
+          <path
+            d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.587 1.961.94 2.796.94 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.767-5.769-5.767zm0 10.378c-.808 0-1.636-.264-2.311-.692l-.165-.105-1.716.45.458-1.674-.114-.182a4.606 4.606 0 0 1-.703-2.409c.001-2.544 2.07-4.613 4.615-4.613 2.544 0 4.614 2.069 4.614 4.613 0 2.544-2.07 4.612-4.614 4.612zm2.535-3.469c-.139-.07-.824-.447-.963-.517-.139-.07-.24-.105-.341.07-.101.175-.391.492-.48.593-.089.102-.178.115-.317.045s-.588-.217-1.12-.691c-.414-.369-.693-.825-.774-.965-.082-.14-.009-.215.061-.284.063-.062.139-.163.208-.244.07-.082.093-.139.139-.232.046-.093.023-.175-.012-.244s-.341-.822-.468-1.126c-.123-.296-.249-.256-.341-.261l-.291-.005c-.101 0-.265.038-.404.189s-.532.52-.532 1.268.544 1.47 1.47 1.47z" />
+        </svg>
+        WhatsApp Chat
+      </a>
+    </div>
+  </div>
+
+  <style>
+    /* ===== SUNYA PAGE (scoped sn- styles) ===== */
+    .sn-hero { padding-bottom: 5rem; }
+    .sn-hero::before { background-image: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?fm=jpg&q=80&w=2000&auto=format&fit=crop'); }
+    .sn-hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3rem; align-items: center; }
+    .sn-hero .hero-content { max-width: none; }
+    .sn-launch-chips { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 2rem; }
+    .sn-launch-chips span { font-size: 0.82rem; color: #D3DDD5; border: 1px solid rgba(255,255,255,0.16); border-radius: var(--radius-pill); padding: 0.35rem 0.9rem; }
+
+    /* Phone mockup */
+    .sn-phone { width: 300px; max-width: 100%; margin-inline: auto; background: #0A1410; border-radius: 38px; padding: 12px; box-shadow: var(--shadow-dark); border: 1px solid rgba(255,255,255,0.12); }
+    .sn-screen { background: var(--paper); border-radius: 28px; overflow: hidden; color: var(--ink); }
+    .sn-screen-top { background: linear-gradient(135deg, var(--moss), var(--moss-light)); color: #FFF; padding: 1.4rem 1.2rem 1.6rem; }
+    .sn-screen-top small { opacity: 0.8; font-size: 0.72rem; }
+    .sn-screen-top strong { display: block; font-size: 1.1rem; line-height: 1.3; }
+    .sn-search { margin-top: 0.9rem; background: rgba(255,255,255,0.95); color: var(--stone); font-size: 0.75rem; border-radius: 10px; padding: 0.55rem 0.8rem; }
+    .sn-screen-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; padding: 1rem; }
+    .sn-screen-grid div { background: #FFF; border: 1px solid var(--line); border-radius: 12px; text-align: center; padding: 0.7rem 0.2rem; font-size: 0.66rem; font-weight: 600; line-height: 1.3; }
+    .sn-screen-grid div b { display: block; font-size: 1.3rem; margin-bottom: 0.2rem; }
+    .sn-screen-card { margin: 0 1rem 1.2rem; background: #FFF; border-radius: 12px; border-left: 4px solid var(--amber); padding: 0.7rem 0.8rem; font-size: 0.72rem; box-shadow: var(--shadow-sm); }
+    .sn-screen-card strong { display: block; font-size: 0.8rem; }
+
+    /* Features grid */
+    .sn-features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .sn-feature { background: #FFF; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.8rem; box-shadow: var(--shadow-sm); transition: var(--transition); display: flex; flex-direction: column; }
+    .sn-feature:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .sn-feature-icon { width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center; font-size: 1.6rem; background: var(--moss-subtle); margin-bottom: 1rem; }
+    .sn-feature h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .sn-feature p { font-size: 0.9rem; color: var(--stone); line-height: 1.65; flex: 1; }
+    .sn-feature a { font-size: 0.88rem; font-weight: 600; color: var(--amber); }
+
+    /* App demo */
+    .sn-demo-section { background: var(--paper-2); }
+    .sn-demo { background: #FFF; border-radius: var(--radius-lg); border: 1px solid var(--line); box-shadow: var(--shadow-md); overflow: hidden; }
+    .sn-tabs { display: flex; overflow-x: auto; background: var(--ink); scrollbar-width: none; }
+    .sn-tab { flex: 1 0 auto; background: none; border: none; color: #B5C4BB; font-family: inherit; font-size: 0.92rem; font-weight: 500; padding: 1.1rem 1.3rem; cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; transition: var(--transition); }
+    .sn-tab:hover { color: #FFF; }
+    .sn-tab.active { color: #FFF; border-bottom-color: var(--amber); background: rgba(255,255,255,0.05); }
+    .sn-panel { display: none; padding: 2rem; }
+    .sn-panel.active { display: block; }
+    .sn-panel-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .sn-panel-head h3 { font-size: 1.4rem; margin-bottom: 0.2rem; }
+    .sn-panel-head p { font-size: 0.9rem; color: var(--stone); margin: 0; }
+    .sn-demo-note { font-size: 0.75rem; color: var(--stone-light); text-align: center; padding: 0.8rem; border-top: 1px solid var(--line); }
+
+    .sn-toolbar { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 1.4rem; }
+    .sn-toolbar .form-input, .sn-toolbar .form-select { flex: 1 1 200px; }
+    .sn-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .sn-item { border: 1px solid var(--line); border-radius: var(--radius-md); padding: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; background: var(--paper); }
+    .sn-item-top { display: flex; justify-content: space-between; gap: 0.8rem; align-items: flex-start; }
+    .sn-item h4 { font-size: 1.02rem; margin: 0; }
+    .sn-meta { font-size: 0.82rem; color: var(--stone); }
+    .sn-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .sn-pill { font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: var(--radius-pill); background: var(--moss-subtle); color: var(--moss); }
+    .sn-pill.warn { background: rgba(243,112,33,0.12); color: var(--amber-hover); }
+    .sn-pill.red { background: rgba(200,30,45,0.1); color: #B3202E; }
+    .sn-item-actions { display: flex; gap: 0.6rem; margin-top: 0.3rem; flex-wrap: wrap; }
+    .sn-btn-sm { font-family: inherit; font-size: 0.82rem; font-weight: 600; padding: 0.5rem 1rem; border-radius: var(--radius-pill); border: 1px solid var(--moss); background: var(--moss); color: #FFF; cursor: pointer; transition: var(--transition); }
+    .sn-btn-sm:hover { background: var(--moss-light); }
+    .sn-btn-sm.ghost { background: transparent; color: var(--moss); }
+    .sn-btn-sm.ghost:hover { background: var(--moss-subtle); }
+    .sn-btn-sm:disabled { opacity: 0.45; cursor: not-allowed; }
+    .sn-empty { grid-column: 1 / -1; text-align: center; color: var(--stone); padding: 2rem; font-size: 0.92rem; }
+
+    .sn-two { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.8rem; align-items: start; }
+    .sn-box { border: 1px solid var(--line); border-radius: var(--radius-md); padding: 1.4rem; background: var(--paper); }
+    .sn-box h4 { font-size: 1rem; margin-bottom: 0.9rem; }
+    .sn-choices { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .sn-choice { font-family: inherit; font-size: 0.85rem; padding: 0.5rem 0.95rem; border-radius: var(--radius-pill); border: 1px solid var(--line); background: #FFF; color: var(--ink); cursor: pointer; transition: var(--transition); }
+    .sn-choice:hover { border-color: var(--moss); }
+    .sn-choice.active { background: var(--moss); border-color: var(--moss); color: #FFF; }
+    .sn-choice:disabled { opacity: 0.4; cursor: not-allowed; text-decoration: line-through; }
+    .sn-ticket { margin-top: 1.2rem; border: 2px dashed var(--moss); border-radius: var(--radius-md); padding: 1.2rem; background: #FFF; display: none; }
+    .sn-ticket.show { display: block; }
+    .sn-ticket strong { color: var(--moss); }
+    .sn-ticket-row { display: flex; justify-content: space-between; font-size: 0.88rem; padding: 0.3rem 0; border-bottom: 1px solid var(--line); }
+    .sn-ticket-row:last-child { border-bottom: none; }
+
+    .sn-cart-line { display: flex; justify-content: space-between; align-items: center; font-size: 0.88rem; padding: 0.45rem 0; border-bottom: 1px solid var(--line); gap: 0.5rem; }
+    .sn-qty { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .sn-qty button { width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--line); background: #FFF; cursor: pointer; font-weight: 700; line-height: 1; }
+    .sn-total { display: flex; justify-content: space-between; font-weight: 700; font-size: 1.05rem; margin-top: 0.9rem; }
+    .sn-price { font-weight: 700; color: var(--ink); }
+    .sn-price s { color: var(--stone-light); font-weight: 400; font-size: 0.8rem; margin-left: 0.3rem; }
+
+    .sn-blood-groups { display: grid; grid-template-columns: repeat(8, 1fr); gap: 0.5rem; margin-bottom: 1.4rem; }
+    .sn-bg { font-family: inherit; font-weight: 700; font-size: 1rem; padding: 0.8rem 0; border-radius: var(--radius-md); border: 2px solid rgba(200,30,45,0.25); background: #FFF; color: #B3202E; cursor: pointer; transition: var(--transition); }
+    .sn-bg.active, .sn-bg:hover { background: #B3202E; color: #FFF; border-color: #B3202E; }
+    .sn-units { font-size: 1.6rem; font-weight: 800; color: #B3202E; line-height: 1; }
+
+    .sn-amb-types { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
+    .sn-amb { text-align: left; font-family: inherit; border: 1px solid var(--line); background: #FFF; border-radius: var(--radius-md); padding: 1rem; cursor: pointer; transition: var(--transition); }
+    .sn-amb.active { border-color: var(--amber); box-shadow: 0 0 0 3px var(--amber-glow); }
+    .sn-amb b { display: block; font-size: 0.95rem; }
+    .sn-amb span { font-size: 0.78rem; color: var(--stone); }
+    .sn-eta { font-size: 2.4rem; font-weight: 800; color: var(--amber); line-height: 1; }
+
+    /* HMS modules (for hospitals) */
+    .sn-hms { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+    .sn-hms-card { background: var(--ink-card); border: 1px solid var(--line-dark); border-radius: var(--radius-md); padding: 1.5rem; transition: var(--transition); }
+    .sn-hms-card:hover { background: var(--ink-card-hover); transform: translateY(-3px); }
+    .sn-hms-card b { font-size: 1.5rem; display: block; margin-bottom: 0.6rem; }
+    .sn-hms-card h4 { color: #FFF; font-size: 1rem; margin-bottom: 0.4rem; }
+    .sn-hms-card p { color: #9FB2A6; font-size: 0.85rem; line-height: 1.6; margin: 0; }
+
+    /* Pages map */
+    .sn-pages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    .sn-page { background: #FFF; border: 1px solid var(--line); border-radius: var(--radius-md); padding: 1.1rem 1.2rem; }
+    .sn-page small { font-size: 0.7rem; font-weight: 700; color: var(--amber); letter-spacing: 0.08em; text-transform: uppercase; }
+    .sn-page h4 { font-size: 0.98rem; margin: 0.2rem 0 0.3rem; }
+    .sn-page p { font-size: 0.8rem; color: var(--stone); margin: 0; line-height: 1.55; }
+
+    @media (max-width: 1024px) {
+      .sn-hero-grid, .sn-two { grid-template-columns: 1fr; }
+      .sn-features { grid-template-columns: repeat(2, 1fr); }
+      .sn-hms, .sn-pages { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .sn-features, .sn-list, .sn-hms, .sn-pages, .sn-amb-types { grid-template-columns: 1fr; }
+      .sn-blood-groups { grid-template-columns: repeat(4, 1fr); }
+      .sn-panel { padding: 1.3rem; }
+      .sn-tab { padding: 0.9rem 1rem; font-size: 0.85rem; }
+    }
+  </style>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero-section sn-hero">
+      <div class="wrap sn-hero-grid">
+        <div class="hero-content">
+          <div class="hero-tag">New Launch · SNG Group Healthcare</div>
+          <h1 class="hero-title">Introducing <span>Sunya</span> — hospital care, one tap away.</h1>
+          <div class="hero-rule"></div>
+          <p class="hero-lede">Sunya is our new hospital management application. Patients can book hospital beds and
+            OPD appointments, order medicines, find nearby hospitals, check blood bank stock and call an ambulance.
+            Hospitals get one system for beds, pharmacy, billing and records.</p>
+          <div class="hero-actions">
+            <a href="#sunyaDemo" class="btn btn-primary">Try the App Demo</a>
+            <a href="#earlyAccess" class="btn btn-outline">Get Early Access</a>
+          </div>
+          <div class="sn-launch-chips">
+            <span>🏥 Book Hospital</span><span>💊 Order Medicine</span><span>📍 Find Hospitals</span>
+            <span>🩸 Blood Banks</span><span>🚑 Ambulance</span><span>🧪 Lab Tests</span>
+          </div>
+        </div>
+
+        <div class="sn-phone" aria-hidden="true">
+          <div class="sn-screen">
+            <div class="sn-screen-top">
+              <small>Good morning 👋</small>
+              <strong>How can Sunya help you today?</strong>
+              <div class="sn-search">🔍 Search hospitals, doctors, medicines…</div>
+            </div>
+            <div class="sn-screen-grid">
+              <div><b>🏥</b>Book Hospital</div>
+              <div><b>💊</b>Medicines</div>
+              <div><b>📍</b>Hospitals</div>
+              <div><b>🩸</b>Blood Bank</div>
+              <div><b>🚑</b>Ambulance</div>
+              <div><b>🧪</b>Lab Tests</div>
+            </div>
+            <div class="sn-screen-card">
+              <strong>Upcoming: Cardiology OPD</strong>
+              Tomorrow, 10:30 AM · Token #14
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="intro-section">
+      <div class="wrap">
+        <div class="sec-head center">
+          <div class="eyebrow">What Sunya Does</div>
+          <h2 class="h2">Six healthcare services in one app.</h2>
+          <p class="sub-title">From booking a bed to getting blood in an emergency, everything is in one place for
+            patients and hospitals.</p>
+        </div>
+
+        <div class="sn-features">
+          <div class="sn-feature">
+            <div class="sn-feature-icon">🏥</div>
+            <h3>Book Hospital</h3>
+            <p>Reserve OPD appointments, general ward, private room or ICU beds with live availability. Get a digital
+              token with no waiting in queues.</p>
+            <a href="#sunyaDemo" data-open-tab="book">Book now &rarr;</a>
+          </div>
+          <div class="sn-feature">
+            <div class="sn-feature-icon">💊</div>
+            <h3>Order Medicine</h3>
+            <p>Upload a prescription or search medicines, compare prices and get doorstep delivery from verified
+              partner pharmacies.</p>
+            <a href="#sunyaDemo" data-open-tab="medicine">Order medicines &rarr;</a>
+          </div>
+          <div class="sn-feature">
+            <div class="sn-feature-icon">📍</div>
+            <h3>Find Hospitals</h3>
+            <p>Search nearby hospitals by specialty, see bed availability, ratings, distance and accepted insurance
+              before you go.</p>
+            <a href="#sunyaDemo" data-open-tab="hospitals">Browse hospitals &rarr;</a>
+          </div>
+          <div class="sn-feature">
+            <div class="sn-feature-icon">🩸</div>
+            <h3>Blood Banks</h3>
+            <p>Check real-time stock by blood group across blood banks, request units for a patient, or register as
+              a donor.</p>
+            <a href="#sunyaDemo" data-open-tab="blood">Check blood stock &rarr;</a>
+          </div>
+          <div class="sn-feature">
+            <div class="sn-feature-icon">🚑</div>
+            <h3>24×7 Ambulance</h3>
+            <p>Request basic or ICU ambulances with live tracking and arrival time. Your chosen hospital is alerted
+              before you arrive.</p>
+            <a href="#sunyaDemo" data-open-tab="ambulance">Request ambulance &rarr;</a>
+          </div>
+          <div class="sn-feature">
+            <div class="sn-feature-icon">🧪</div>
+            <h3>Lab Tests &amp; Reports</h3>
+            <p>Book diagnostic tests with home sample collection. Reports are stored securely in your Sunya health
+              record.</p>
+            <a href="#sunyaDemo" data-open-tab="lab">Book a test &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE APP DEMO -->
+    <section class="intro-section sn-demo-section" id="sunyaDemo">
+      <div class="wrap">
+        <div class="sec-head center">
+          <div class="eyebrow">Live Preview</div>
+          <h2 class="h2">Try Sunya before it launches.</h2>
+          <p class="sub-title">Open each screen below to see how the app works.</p>
+        </div>
+
+        <div class="sn-demo">
+          <div class="sn-tabs" role="tablist">
+            <button class="sn-tab active" data-tab="hospitals" role="tab">📍 Hospitals</button>
+            <button class="sn-tab" data-tab="book" role="tab">🏥 Book Hospital</button>
+            <button class="sn-tab" data-tab="medicine" role="tab">💊 Order Medicine</button>
+            <button class="sn-tab" data-tab="blood" role="tab">🩸 Blood Banks</button>
+            <button class="sn-tab" data-tab="ambulance" role="tab">🚑 Ambulance</button>
+            <button class="sn-tab" data-tab="lab" role="tab">🧪 Lab Tests</button>
+          </div>
+
+          <!-- HOSPITALS -->
+          <div class="sn-panel active" id="panel-hospitals" role="tabpanel">
+            <div class="sn-panel-head">
+              <div>
+                <h3>Find Hospitals Near You</h3>
+                <p>Filter by city and specialty. Bed counts update live from the hospital's Sunya system.</p>
+              </div>
+            </div>
+            <div class="sn-toolbar">
+              <input type="search" class="form-input" id="hospSearch" placeholder="Search hospital name…">
+              <select class="form-select" id="hospCity">
+                <option value="">All cities</option>
+                <option>Agra</option>
+                <option>Lucknow</option>
+              </select>
+              <select class="form-select" id="hospSpec">
+                <option value="">All specialties</option>
+                <option>Cardiology</option>
+                <option>Orthopaedics</option>
+                <option>Neurology</option>
+                <option>Paediatrics</option>
+                <option>Gynaecology</option>
+                <option>General Medicine</option>
+              </select>
+            </div>
+            <div class="sn-list" id="hospList"></div>
+          </div>
+
+          <!-- BOOK HOSPITAL -->
+          <div class="sn-panel" id="panel-book" role="tabpanel">
+            <div class="sn-panel-head">
+              <div>
+                <h3>Book a Hospital Visit or Bed</h3>
+                <p>Choose a hospital, booking type and slot to get your token.</p>
+              </div>
+            </div>
+            <div class="sn-two">
+              <form class="sn-box" id="bookForm">
+                <div class="form-grid">
+                  <div class="form-group full">
+                    <label class="form-label" for="bkHospital">Hospital</label>
+                    <select class="form-select" id="bkHospital"></select>
+                  </div>
+                  <div class="form-group full">
+                    <span class="form-label">Booking type</span>
+                    <div class="sn-choices" id="bkType">
+                      <button type="button" class="sn-choice active" data-val="OPD Appointment">OPD Appointment</button>
+                      <button type="button" class="sn-choice" data-val="General Ward Bed">General Ward</button>
+                      <button type="button" class="sn-choice" data-val="Private Room">Private Room</button>
+                      <button type="button" class="sn-choice" data-val="ICU Bed">ICU Bed</button>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="bkDept">Department</label>
+                    <select class="form-select" id="bkDept"></select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="bkDate">Date</label>
+                    <input type="date" class="form-input" id="bkDate" required>
+                  </div>
+                  <div class="form-group full">
+                    <span class="form-label">Time slot</span>
+                    <div class="sn-choices" id="bkSlot">
+                      <button type="button" class="sn-choice active">09:00 AM</button>
+                      <button type="button" class="sn-choice">10:30 AM</button>
+                      <button type="button" class="sn-choice" disabled>12:00 PM</button>
+                      <button type="button" class="sn-choice">02:30 PM</button>
+                      <button type="button" class="sn-choice">04:00 PM</button>
+                      <button type="button" class="sn-choice">06:00 PM</button>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="bkName">Patient name</label>
+                    <input type="text" class="form-input" id="bkName" placeholder="Full name" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="bkAge">Age</label>
+                    <input type="number" class="form-input" id="bkAge" min="0" max="120" placeholder="e.g. 42" required>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Confirm Booking &rarr;</button>
+              </form>
+
+              <div>
+                <div class="sn-box">
+                  <h4>Why book with Sunya?</h4>
+                  <ul style="padding-left:1.1rem;display:grid;gap:0.45rem;font-size:0.88rem;color:var(--stone)">
+                    <li>Live bed availability from hospital systems</li>
+                    <li>Digital token that skips the registration queue</li>
+                    <li>Reminders by SMS and WhatsApp</li>
+                    <li>Free cancellation up to 2 hours before</li>
+                    <li>Ayushman Bharat and cashless insurance support</li>
+                  </ul>
+                </div>
+                <div class="sn-ticket" id="bkTicket"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ORDER MEDICINE -->
+          <div class="sn-panel" id="panel-medicine" role="tabpanel">
+            <div class="sn-panel-head">
+              <div>
+                <h3>Order Medicines</h3>
+                <p>Add medicines to your cart or upload a prescription. Delivered within hours.</p>
+              </div>
+            </div>
+            <div class="sn-two">
+              <div>
+                <div class="sn-toolbar">
+                  <input type="search" class="form-input" id="medSearch" placeholder="Search medicines…">
+                </div>
+                <div class="sn-list" id="medList"></div>
+              </div>
+              <div class="sn-box">
+                <h4>🛒 Your Cart</h4>
+                <div id="cartLines"><p class="sn-meta">Your cart is empty.</p></div>
+                <div class="sn-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+                <div class="form-group" style="margin-top:1rem">
+                  <label class="form-label" for="rxUpload">Upload prescription (optional)</label>
+                  <input type="file" class="form-input" id="rxUpload" accept="image/*,.pdf">
+                </div>
+                <button type="button" class="btn btn-primary btn-submit" id="placeOrder" disabled>Place Order &rarr;</button>
+                <div class="sn-ticket" id="orderTicket"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BLOOD BANKS -->
+          <div class="sn-panel" id="panel-blood" role="tabpanel">
+            <div class="sn-panel-head">
+              <div>
+                <h3>Blood Bank Availability</h3>
+                <p>Select a blood group to see units available at nearby blood banks.</p>
+              </div>
+              <button type="button" class="sn-btn-sm ghost" id="donorBtn">❤️ Register as Donor</button>
+            </div>
+            <div class="sn-blood-groups" id="bloodGroups"></div>
+            <div class="sn-list" id="bloodList"></div>
+            <div class="sn-ticket" id="bloodTicket"></div>
+          </div>
+
+          <!-- AMBULANCE -->
+          <div class="sn-panel" id="panel-ambulance" role="tabpanel">
+            <div class="sn-panel-head">
+              <div>
+                <h3>Request an Ambulance</h3>
+                <p>For life-threatening emergencies, always also dial <strong>108</strong>.</p>
+              </div>
+            </div>
+            <div class="sn-two">
+              <form class="sn-box" id="ambForm">
+                <span class="form-label">Ambulance type</span>
+                <div class="sn-amb-types" id="ambTypes" style="margin:0.5rem 0 1.2rem">
+                  <button type="button" class="sn-amb active" data-val="Basic Life Support"><b>🚐 Basic (BLS)</b><span>Oxygen, first aid</span></button>
+                  <button type="button" class="sn-amb" data-val="Advanced Life Support"><b>🚑 Advanced (ALS)</b><span>Cardiac monitor, paramedic</span></button>
+                  <button type="button" class="sn-amb" data-val="ICU on Wheels"><b>🏥 ICU on Wheels</b><span>Ventilator, doctor on board</span></button>
+                </div>
+                <div class="form-grid">
+                  <div class="form-group full">
+                    <label class="form-label" for="ambPickup">Pickup address</label>
+                    <input type="text" class="form-input" id="ambPickup" placeholder="House no., area, landmark" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="ambDrop">Destination hospital</label>
+                    <select class="form-select" id="ambDrop"></select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="ambPhone">Contact number</label>
+                    <input type="tel" class="form-input" id="ambPhone" placeholder="+91" required>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Request Ambulance &rarr;</button>
+              </form>
+              <div class="sn-box" id="ambStatus">
+                <h4>Live Status</h4>
+                <p class="sn-meta">Fill in the form to dispatch the nearest available ambulance. You'll see the
+                  driver, vehicle and arrival time here.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- LAB TESTS -->
+          <div class="sn-panel" id="panel-lab" role="tabpanel">
+            <div class="sn-panel-head">
+              <div>
+                <h3>Lab Tests with Home Collection</h3>
+                <p>Book NABL-accredited partner labs. Reports arrive in your Sunya health record.</p>
+              </div>
+            </div>
+            <div class="sn-list" id="labList"></div>
+            <div class="sn-ticket" id="labTicket"></div>
+          </div>
+
+          <div class="sn-demo-note">Demo preview: hospitals, prices and stock shown here are sample data for
+            illustration only.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOR HOSPITALS: HMS -->
+    <section class="tenders-section">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow gold">Sunya for Hospitals</div>
+          <h2 class="h2 light">A complete hospital management system behind the app.</h2>
+          <p class="sub-title light">Hospitals that join Sunya get a cloud HMS that runs their front desk, wards,
+            pharmacy and billing, and connects them to patients on the app.</p>
+        </div>
+        <div class="sn-hms">
+          <div class="sn-hms-card"><b>🗂️</b><h4>OPD &amp; IPD</h4><p>Registration, tokens, doctor queues, admissions and discharge summaries.</p></div>
+          <div class="sn-hms-card"><b>🛏️</b><h4>Bed Management</h4><p>Live ward, private room and ICU occupancy shown to patients on the app.</p></div>
+          <div class="sn-hms-card"><b>💊</b><h4>Pharmacy &amp; Inventory</h4><p>Stock, batch and expiry tracking, purchase orders and online medicine orders.</p></div>
+          <div class="sn-hms-card"><b>🧾</b><h4>Billing &amp; Insurance</h4><p>GST billing, packages, TPA and cashless claims, Ayushman Bharat support.</p></div>
+          <div class="sn-hms-card"><b>📋</b><h4>Electronic Records</h4><p>Patient history, prescriptions and reports in one secure record (ABHA ready).</p></div>
+          <div class="sn-hms-card"><b>🧪</b><h4>Lab &amp; Radiology</h4><p>Sample tracking, result entry and automatic report delivery to patients.</p></div>
+          <div class="sn-hms-card"><b>🩸</b><h4>Blood Bank Module</h4><p>Donor records, component stock, cross-match and issue registers.</p></div>
+          <div class="sn-hms-card"><b>📊</b><h4>Analytics</h4><p>Daily revenue, occupancy, department performance and staff dashboards.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APP PAGES -->
+    <section class="intro-section">
+      <div class="wrap">
+        <div class="sec-head center">
+          <div class="eyebrow">Inside the App</div>
+          <h2 class="h2">Every screen in Sunya.</h2>
+          <p class="sub-title">The patient app and hospital dashboard at launch.</p>
+        </div>
+        <div class="sn-pages">
+          <div class="sn-page"><small>Patient</small><h4>Home &amp; Search</h4><p>Quick actions and search for hospitals, doctors and medicines.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Hospital Listing</h4><p>Nearby hospitals with specialties, ratings and live beds.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Hospital Profile</h4><p>Doctors, facilities, photos, insurance and directions.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Book Hospital</h4><p>OPD slots, ward, private room and ICU bed booking.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Medicine Store</h4><p>Search, cart, prescription upload and checkout.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Order Tracking</h4><p>Live status for medicine orders and deliveries.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Blood Banks</h4><p>Stock by group, blood requests and donor registration.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Ambulance SOS</h4><p>One-tap request with live tracking.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Lab Tests</h4><p>Test packages, home collection and reports.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Health Records</h4><p>Prescriptions, reports and visit history for the family.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>My Bookings</h4><p>Upcoming visits, tokens, cancellations and invoices.</p></div>
+          <div class="sn-page"><small>Patient</small><h4>Profile &amp; Family</h4><p>Family members, insurance cards and addresses.</p></div>
+          <div class="sn-page"><small>Hospital</small><h4>Admin Dashboard</h4><p>Bookings, occupancy and revenue at a glance.</p></div>
+          <div class="sn-page"><small>Hospital</small><h4>Reception &amp; Queue</h4><p>Walk-ins, app tokens and doctor queues.</p></div>
+          <div class="sn-page"><small>Hospital</small><h4>Pharmacy Panel</h4><p>Incoming orders, stock and dispatch.</p></div>
+          <div class="sn-page"><small>Hospital</small><h4>Blood Bank Panel</h4><p>Stock updates, requests and donor camps.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="intro-section" style="background:var(--paper-2)">
+      <div class="wrap">
+        <div class="sec-head center">
+          <div class="eyebrow">How It Works</div>
+          <h2 class="h2">Three steps to care.</h2>
+        </div>
+        <div class="sn-features">
+          <div class="sn-feature"><div class="sn-feature-icon">1</div><h3>Sign up</h3><p>Register with your mobile number and add family members.</p></div>
+          <div class="sn-feature"><div class="sn-feature-icon">2</div><h3>Search &amp; choose</h3><p>Find a hospital, medicine, blood bank or test that suits you.</p></div>
+          <div class="sn-feature"><div class="sn-feature-icon">3</div><h3>Book &amp; pay</h3><p>Confirm instantly and pay online, by UPI, or at the hospital.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section intro-section">
+      <div class="wrap">
+        <div class="sec-head center">
+          <div class="eyebrow">FAQ</div>
+          <h2 class="h2">Questions about Sunya</h2>
+        </div>
+        <div class="faq-container">
+          <div class="faq-item">
+            <div class="faq-question">When and where is Sunya launching? <span class="faq-toggle-icon">+</span></div>
+            <div class="faq-answer">Sunya is launching first in Agra and Lucknow, with more Uttar Pradesh cities to follow. Sign up for early access below to be notified on launch day.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">Is the Sunya app free for patients? <span class="faq-toggle-icon">+</span></div>
+            <div class="faq-answer">Yes. Downloading and using the app is free. You only pay the hospital, pharmacy or lab for the services you book.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">How can my hospital, pharmacy or blood bank join? <span class="faq-toggle-icon">+</span></div>
+            <div class="faq-answer">Fill in the partner form below and choose "Hospital / Clinic", "Pharmacy" or "Blood Bank". Our team will arrange a demo of the Sunya hospital management system and handle onboarding.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">Is my health data safe? <span class="faq-toggle-icon">+</span></div>
+            <div class="faq-answer">Health records are encrypted and only shared with the hospitals and doctors you choose. Sunya is being built to follow India's Ayushman Bharat Digital Mission (ABDM) guidelines.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EARLY ACCESS -->
+    <section class="intro-section" id="earlyAccess">
+      <div class="wrap intro-grid">
+        <div>
+          <div class="eyebrow">Early Access &amp; Partners</div>
+          <h2 class="h2">Be among the first to use Sunya.</h2>
+          <p>Patients can join the waitlist for launch updates. Hospitals, clinics, pharmacies, labs and blood banks can
+            sign up as launch partners and get onboarding support.</p>
+          <div style="background:#FFF;padding:1.8rem;border-radius:8px;border:1px solid var(--line);margin-top:1.8rem">
+            <h4 style="color:var(--moss);margin-bottom:0.6rem">Launch partners get:</h4>
+            <ul style="padding-left:1.2rem;display:grid;gap:0.4rem;font-size:0.9rem;color:var(--stone)">
+              <li>Free setup of the Sunya hospital management system</li>
+              <li>Featured listing on the Sunya patient app</li>
+              <li>Staff training and data migration support</li>
+              <li>Dedicated relationship manager in Agra &amp; Lucknow</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="contact-card-form">
+          <h3 class="form-title">Join Sunya</h3>
+          <p class="form-sub">We'll contact you before launch.</p>
+          <form id="sunyaForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="sName">Name *</label>
+                <input type="text" id="sName" class="form-input" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="sPhone">Phone *</label>
+                <input type="tel" id="sPhone" class="form-input" placeholder="+91 98765 00000" required>
+              </div>
+              <div class="form-group full">
+                <label class="form-label" for="sRole">I am a *</label>
+                <select id="sRole" class="form-select" required>
+                  <option>Patient / Family member</option>
+                  <option>Hospital / Clinic</option>
+                  <option>Pharmacy</option>
+                  <option>Diagnostic Lab</option>
+                  <option>Blood Bank</option>
+                  <option>Ambulance Operator</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label class="form-label" for="sCity">City</label>
+                <input type="text" id="sCity" class="form-input" placeholder="e.g. Agra">
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">Get Early Access &rarr;</button>
+            <div class="form-feedback" id="sunyaFeedback"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.png" alt="SNGINFRA TECH OPC PVT LTD">
+          <p class="footer-desc">SNGINFRA TECH OPC PVT LTD — Civil EPC, Plotted Townships, Public Parks &amp; Leisure
+            Destinations.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Tenders Desk</h5>
+          <p style="font-size:0.88rem;line-height:1.7;color:#8E9F94;">B-187, Ansal Town, Bagda, Baroli Aheer, Shamsabad
+            Road, Agra, UP - 282001<br>Tender Line: +91 63987 41359<br>Email: tenders@snginfratech.com
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Certifications</h5>
+          <p style="font-size:0.85rem;color:#8E9F94;">Class A Civil Contractor<br>ISO 9001:2015 (QMS)<br>ISO 45001:2018
+            (OHSMS)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SNGINFRA TECH OPC PVT LTD. All rights reserved.</span>
+        <span>Designed &amp; Developed by <a href="https://sharkwaveinfo.com/" target="_blank" rel="noopener"
+            class="dev-credit">Sharkkwave Infotech Pvt Ltd</a></span>
+        <span>Agra &amp; Lucknow, UP</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK ACTIONS (CALL & WHATSAPP) -->
+  <div class="floating-actions" id="floatingActions">
+    <a href="tel:+916398741359" class="btn-float-call" aria-label="Call SNGINFRA TECH OPC PVT LTD">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+      </svg>
+      <span class="btn-float-text">Call: +91 63987 41359</span>
+    </a>
+    <a href="https://wa.me/916398741359?text=Hello%20SNGINFRA%20TECH%20OPC%20PVT%20LTD,%20I%20would%20like%20to%20enquire%20about%20Government%20Tenders%20and%20Joint%20Ventures."
+      class="btn-float-wa" target="_blank" rel="noopener" aria-label="WhatsApp Quick Chat">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.587 1.961.94 2.796.94 3.183 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.767-5.769-5.767zm0 10.378c-.808 0-1.636-.264-2.311-.692l-.165-.105-1.716.45.458-1.674-.114-.182a4.606 4.606 0 0 1-.703-2.409c.001-2.544 2.07-4.613 4.615-4.613 2.544 0 4.614 2.069 4.614 4.613 0 2.544-2.07 4.612-4.614 4.612zm2.535-3.469c-.139-.07-.824-.447-.963-.517-.139-.07-.24-.105-.341.07-.101.175-.391.492-.48.593-.089.102-.178.115-.317.045s-.588-.217-1.12-.691c-.414-.369-.693-.825-.774-.965-.082-.14-.009-.215.061-.284.063-.062.139-.163.208-.244.07-.082.093-.139.139-.232.046-.093.023-.175-.012-.244s-.341-.822-.468-1.126c-.123-.296-.249-.256-.341-.261l-.291-.005c-.101 0-.265.038-.404.189s-.532.52-.532 1.268.544 1.47 1.47 1.47z" />
+      </svg>
+      <span class="btn-float-text">WhatsApp</span>
+    </a>
+    <button class="btn-scroll-top" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      // ---------- Sample data (demo only) ----------
+      const hospitals = [
+        { name: 'CityCare Multispeciality Hospital', city: 'Agra', area: 'Sikandra', km: 2.4, rating: 4.6, beds: { general: 18, private: 6, icu: 2 }, specs: ['Cardiology', 'General Medicine', 'Orthopaedics'] },
+        { name: 'Yamuna Heart & Neuro Centre', city: 'Agra', area: 'Kamla Nagar', km: 4.1, rating: 4.7, beds: { general: 9, private: 3, icu: 0 }, specs: ['Cardiology', 'Neurology'] },
+        { name: 'Shanti Mother & Child Hospital', city: 'Agra', area: 'Dayal Bagh', km: 5.8, rating: 4.5, beds: { general: 22, private: 8, icu: 4 }, specs: ['Gynaecology', 'Paediatrics'] },
+        { name: 'Taj Ortho & Trauma Hospital', city: 'Agra', area: 'Fatehabad Road', km: 7.2, rating: 4.3, beds: { general: 12, private: 4, icu: 1 }, specs: ['Orthopaedics', 'General Medicine'] },
+        { name: 'Gomti Super Speciality Hospital', city: 'Lucknow', area: 'Gomti Nagar', km: 3.0, rating: 4.8, beds: { general: 30, private: 10, icu: 5 }, specs: ['Cardiology', 'Neurology', 'Orthopaedics', 'General Medicine'] },
+        { name: 'Awadh Children\'s Hospital', city: 'Lucknow', area: 'Aliganj', km: 6.5, rating: 4.4, beds: { general: 14, private: 2, icu: 3 }, specs: ['Paediatrics', 'Gynaecology'] }
+      ];
+      const medicines = [
+        { name: 'Paracetamol 650mg', pack: 'Strip of 15 tablets', price: 32, mrp: 38 },
+        { name: 'Cetirizine 10mg', pack: 'Strip of 10 tablets', price: 18, mrp: 22 },
+        { name: 'Amoxicillin 500mg', pack: 'Strip of 10 capsules', price: 96, mrp: 112, rx: true },
+        { name: 'ORS Electrolyte', pack: 'Pack of 4 sachets', price: 80, mrp: 88 },
+        { name: 'Vitamin D3 60K', pack: 'Strip of 4 capsules', price: 118, mrp: 135 },
+        { name: 'Metformin 500mg', pack: 'Strip of 20 tablets', price: 42, mrp: 50, rx: true },
+        { name: 'Digital Thermometer', pack: '1 unit', price: 199, mrp: 299 },
+        { name: 'Antiseptic Liquid', pack: '500 ml bottle', price: 185, mrp: 210 }
+      ];
+      const bloodGroups = ['A+', 'A-', 'B+', 'B-', 'O+', 'O-', 'AB+', 'AB-'];
+      const bloodBanks = [
+        { name: 'District Hospital Blood Bank', city: 'Agra', area: 'MG Road', open: '24×7', stock: { 'A+': 14, 'A-': 2, 'B+': 21, 'B-': 1, 'O+': 18, 'O-': 0, 'AB+': 6, 'AB-': 1 } },
+        { name: 'Red Cross Blood Centre', city: 'Agra', area: 'Civil Lines', open: '8 AM – 8 PM', stock: { 'A+': 8, 'A-': 0, 'B+': 12, 'B-': 2, 'O+': 9, 'O-': 3, 'AB+': 4, 'AB-': 0 } },
+        { name: 'Jeevan Dhara Blood Bank', city: 'Lucknow', area: 'Hazratganj', open: '24×7', stock: { 'A+': 25, 'A-': 4, 'B+': 30, 'B-': 3, 'O+': 27, 'O-': 2, 'AB+': 9, 'AB-': 2 } },
+        { name: 'Sanjeevani Blood Centre', city: 'Lucknow', area: 'Indira Nagar', open: '9 AM – 9 PM', stock: { 'A+': 5, 'A-': 1, 'B+': 7, 'B-': 0, 'O+': 6, 'O-': 1, 'AB+': 2, 'AB-': 0 } }
+      ];
+      const labTests = [
+        { name: 'Complete Blood Count (CBC)', info: '24 parameters · Report in 12 hrs', price: 299, mrp: 450 },
+        { name: 'Full Body Checkup', info: '80+ tests · Fasting required', price: 1499, mrp: 2999 },
+        { name: 'Diabetes Panel (HbA1c + FBS)', info: '3 tests · Report in 24 hrs', price: 549, mrp: 800 },
+        { name: 'Thyroid Profile (T3, T4, TSH)', info: '3 tests · Report in 24 hrs', price: 399, mrp: 650 },
+        { name: 'Lipid Profile', info: '8 parameters · Fasting required', price: 449, mrp: 700 },
+        { name: 'Vitamin D & B12', info: '2 tests · Report in 48 hrs', price: 999, mrp: 1800 }
+      ];
+
+      const $ = (id) => document.getElementById(id);
+      const inr = (n) => '₹' + n.toLocaleString('en-IN');
+      const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      const rand = (a, b) => Math.floor(Math.random() * (b - a + 1)) + a;
+
+      // ---------- Tabs ----------
+      const tabs = document.querySelectorAll('.sn-tab');
+      function openTab(name) {
+        tabs.forEach((t) => t.classList.toggle('active', t.dataset.tab === name));
+        document.querySelectorAll('.sn-panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + name));
+      }
+      tabs.forEach((t) => t.addEventListener('click', () => openTab(t.dataset.tab)));
+      document.querySelectorAll('[data-open-tab]').forEach((a) => a.addEventListener('click', () => openTab(a.dataset.openTab)));
+
+      // Single-select chip groups
+      function chipGroup(container, selector) {
+        container.addEventListener('click', (e) => {
+          const btn = e.target.closest(selector);
+          if (!btn || btn.disabled) return;
+          container.querySelectorAll(selector).forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+        });
+      }
+
+      // ---------- Hospitals ----------
+      function renderHospitals() {
+        const q = $('hospSearch').value.trim().toLowerCase();
+        const city = $('hospCity').value;
+        const spec = $('hospSpec').value;
+        const list = hospitals.filter((h) =>
+          (!q || h.name.toLowerCase().includes(q)) && (!city || h.city === city) && (!spec || h.specs.includes(spec)));
+        $('hospList').innerHTML = list.length ? list.map((h) => {
+          const i = hospitals.indexOf(h);
+          return `<div class="sn-item">
+            <div class="sn-item-top"><h4>${esc(h.name)}</h4><span class="sn-pill">★ ${h.rating}</span></div>
+            <div class="sn-meta">📍 ${esc(h.area)}, ${esc(h.city)} · ${h.km} km away</div>
+            <div class="sn-pills">${h.specs.map((s) => `<span class="sn-pill warn">${esc(s)}</span>`).join('')}</div>
+            <div class="sn-meta">Beds free: General <b>${h.beds.general}</b> · Private <b>${h.beds.private}</b> · ICU <b style="color:${h.beds.icu ? 'inherit' : '#B3202E'}">${h.beds.icu}</b></div>
+            <div class="sn-item-actions">
+              <button class="sn-btn-sm" data-book="${i}">Book Now</button>
+              <button class="sn-btn-sm ghost" data-amb="${i}">🚑 Ambulance</button>
+            </div>
+          </div>`;
+        }).join('') : '<div class="sn-empty">No hospitals match your filters.</div>';
+      }
+      ['hospSearch', 'hospCity', 'hospSpec'].forEach((id) => $(id).addEventListener('input', renderHospitals));
+      $('hospList').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-book]');
+        const a = e.target.closest('[data-amb]');
+        if (b) { $('bkHospital').value = b.dataset.book; fillDepts(); openTab('book'); }
+        if (a) { $('ambDrop').value = a.dataset.amb; openTab('ambulance'); }
+      });
+
+      // ---------- Book Hospital ----------
+      const hospOptions = hospitals.map((h, i) => `<option value="${i}">${esc(h.name)} — ${esc(h.city)}</option>`).join('');
+      $('bkHospital').innerHTML = hospOptions;
+      $('ambDrop').innerHTML = hospOptions;
+      function fillDepts() {
+        const h = hospitals[$('bkHospital').value];
+        $('bkDept').innerHTML = h.specs.map((s) => `<option>${esc(s)}</option>`).join('');
+      }
+      $('bkHospital').addEventListener('change', fillDepts);
+      fillDepts();
+      const today = new Date();
+      const iso = (d) => d.toISOString().slice(0, 10);
+      $('bkDate').min = iso(today);
+      $('bkDate').value = iso(new Date(today.getTime() + 86400000));
+      chipGroup($('bkType'), '.sn-choice');
+      chipGroup($('bkSlot'), '.sn-choice');
+
+      $('bookForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const h = hospitals[$('bkHospital').value];
+        const type = $('bkType').querySelector('.active').dataset.val;
+        const slot = $('bkSlot').querySelector('.active').textContent;
+        const key = { 'General Ward Bed': 'general', 'Private Room': 'private', 'ICU Bed': 'icu' }[type];
+        const t = $('bkTicket');
+        if (key && h.beds[key] === 0) {
+          t.innerHTML = `<strong>No ${esc(type)} available at ${esc(h.name)}.</strong><p class="sn-meta" style="margin:0.4rem 0 0">Please choose another hospital or booking type.</p>`;
+          t.classList.add('show');
+          return;
+        }
+        if (key) h.beds[key]--;
+        const date = new Date($('bkDate').value).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+        t.innerHTML = `<strong>✅ Booking confirmed</strong>
+          <div style="margin-top:0.7rem">
+            <div class="sn-ticket-row"><span>Booking ID</span><b>SUN-${rand(100000, 999999)}</b></div>
+            <div class="sn-ticket-row"><span>Patient</span><b>${esc($('bkName').value)} (${esc($('bkAge').value)} yrs)</b></div>
+            <div class="sn-ticket-row"><span>Hospital</span><b>${esc(h.name)}</b></div>
+            <div class="sn-ticket-row"><span>Type</span><b>${esc(type)} · ${esc($('bkDept').value)}</b></div>
+            <div class="sn-ticket-row"><span>When</span><b>${date}, ${esc(slot)}</b></div>
+            <div class="sn-ticket-row"><span>Token</span><b>#${rand(5, 40)}</b></div>
+          </div>`;
+        t.classList.add('show');
+        renderHospitals();
+      });
+
+      // ---------- Medicines ----------
+      const cart = {};
+      function renderMeds() {
+        const q = $('medSearch').value.trim().toLowerCase();
+        const list = medicines.filter((m) => !q || m.name.toLowerCase().includes(q));
+        $('medList').innerHTML = list.length ? list.map((m) => {
+          const i = medicines.indexOf(m);
+          return `<div class="sn-item">
+            <div class="sn-item-top"><h4>${esc(m.name)}</h4>${m.rx ? '<span class="sn-pill red">Rx</span>' : ''}</div>
+            <div class="sn-meta">${esc(m.pack)}</div>
+            <div class="sn-price">${inr(m.price)}<s>${inr(m.mrp)}</s></div>
+            <div class="sn-item-actions"><button class="sn-btn-sm" data-add="${i}">${cart[i] ? 'Added (' + cart[i] + ')' : 'Add to Cart'}</button></div>
+          </div>`;
+        }).join('') : '<div class="sn-empty">No medicines found.</div>';
+      }
+      function renderCart() {
+        const ids = Object.keys(cart);
+        let total = 0;
+        $('cartLines').innerHTML = ids.length ? ids.map((i) => {
+          const m = medicines[i];
+          total += m.price * cart[i];
+          return `<div class="sn-cart-line"><span>${esc(m.name)}</span>
+            <span class="sn-qty"><button data-dec="${i}">−</button>${cart[i]}<button data-inc="${i}">+</button></span>
+            <b>${inr(m.price * cart[i])}</b></div>`;
+        }).join('') : '<p class="sn-meta">Your cart is empty.</p>';
+        $('cartTotal').textContent = inr(total);
+        $('placeOrder').disabled = !ids.length;
+        renderMeds();
+      }
+      $('medSearch').addEventListener('input', renderMeds);
+      $('medList').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-add]');
+        if (b) { cart[b.dataset.add] = (cart[b.dataset.add] || 0) + 1; renderCart(); }
+      });
+      $('cartLines').addEventListener('click', (e) => {
+        const inc = e.target.closest('[data-inc]');
+        const dec = e.target.closest('[data-dec]');
+        if (inc) cart[inc.dataset.inc]++;
+        if (dec && --cart[dec.dataset.dec] <= 0) delete cart[dec.dataset.dec];
+        if (inc || dec) renderCart();
+      });
+      $('placeOrder').addEventListener('click', () => {
+        const needsRx = Object.keys(cart).some((i) => medicines[i].rx);
+        const t = $('orderTicket');
+        if (needsRx && !$('rxUpload').files.length) {
+          t.innerHTML = '<strong>Prescription needed</strong><p class="sn-meta" style="margin:0.4rem 0 0">Your cart has Rx medicines. Please upload a prescription to continue.</p>';
+          t.classList.add('show');
+          return;
+        }
+        t.innerHTML = `<strong>✅ Order placed</strong>
+          <div class="sn-ticket-row" style="margin-top:0.6rem"><span>Order ID</span><b>MED-${rand(10000, 99999)}</b></div>
+          <div class="sn-ticket-row"><span>Amount</span><b>${$('cartTotal').textContent}</b></div>
+          <div class="sn-ticket-row"><span>Delivery</span><b>Within ${rand(2, 4)} hours</b></div>`;
+        t.classList.add('show');
+        Object.keys(cart).forEach((k) => delete cart[k]);
+        $('rxUpload').value = '';
+        renderCart();
+      });
+
+      // ---------- Blood Banks ----------
+      let activeGroup = 'O+';
+      function renderBlood() {
+        $('bloodGroups').innerHTML = bloodGroups.map((g) => `<button class="sn-bg${g === activeGroup ? ' active' : ''}" data-g="${g}">${g}</button>`).join('');
+        $('bloodList').innerHTML = bloodBanks.map((b, i) => {
+          const u = b.stock[activeGroup];
+          return `<div class="sn-item">
+            <div class="sn-item-top"><div><h4>${esc(b.name)}</h4><div class="sn-meta">📍 ${esc(b.area)}, ${esc(b.city)} · 🕒 ${esc(b.open)}</div></div>
+              <div style="text-align:right"><div class="sn-units">${u}</div><div class="sn-meta">units ${activeGroup}</div></div></div>
+            <div class="sn-pills"><span class="sn-pill ${u === 0 ? 'red' : u < 5 ? 'warn' : ''}">${u === 0 ? 'Out of stock' : u < 5 ? 'Low stock' : 'Available'}</span></div>
+            <div class="sn-item-actions"><button class="sn-btn-sm" data-req="${i}" ${u === 0 ? 'disabled' : ''}>Request Blood</button></div>
+          </div>`;
+        }).join('');
+      }
+      $('bloodGroups').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-g]');
+        if (b) { activeGroup = b.dataset.g; renderBlood(); }
+      });
+      $('bloodList').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-req]');
+        if (!b) return;
+        const bank = bloodBanks[b.dataset.req];
+        bank.stock[activeGroup]--;
+        $('bloodTicket').innerHTML = `<strong>✅ Request sent to ${esc(bank.name)}</strong>
+          <p class="sn-meta" style="margin:0.4rem 0 0">1 unit of <b>${activeGroup}</b> reserved for 4 hours. Request ID BLD-${rand(1000, 9999)}. Carry the doctor's requisition form when collecting.</p>`;
+        $('bloodTicket').classList.add('show');
+        renderBlood();
+      });
+      $('donorBtn').addEventListener('click', () => {
+        $('bloodTicket').innerHTML = '<strong>❤️ Thank you for stepping up!</strong><p class="sn-meta" style="margin:0.4rem 0 0">Donor registration opens in the Sunya app at launch. Join early access below and we\'ll notify you about donation camps near you.</p>';
+        $('bloodTicket').classList.add('show');
+      });
+
+      // ---------- Ambulance ----------
+      chipGroup($('ambTypes'), '.sn-amb');
+      let ambTimer;
+      $('ambForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        clearInterval(ambTimer);
+        const type = $('ambTypes').querySelector('.active').dataset.val;
+        const h = hospitals[$('ambDrop').value];
+        let eta = rand(7, 14);
+        const vehicle = 'UP80 AT ' + rand(1000, 9999);
+        const box = $('ambStatus');
+        const draw = () => {
+          box.innerHTML = `<h4>🚨 Ambulance dispatched</h4>
+            <div class="sn-eta">${eta > 0 ? eta + ' min' : 'Arrived'}</div>
+            <p class="sn-meta">${eta > 0 ? 'estimated arrival' : 'Ambulance is at your location'}</p>
+            <div class="sn-ticket-row"><span>Type</span><b>${esc(type)}</b></div>
+            <div class="sn-ticket-row"><span>Vehicle</span><b>${vehicle}</b></div>
+            <div class="sn-ticket-row"><span>Pickup</span><b>${esc($('ambPickup').value)}</b></div>
+            <div class="sn-ticket-row"><span>To</span><b>${esc(h.name)}</b></div>
+            <p class="sn-meta" style="margin-top:0.8rem">The hospital emergency desk has been notified.</p>`;
+        };
+        draw();
+        ambTimer = setInterval(() => { eta--; draw(); if (eta <= 0) clearInterval(ambTimer); }, 3000);
+      });
+
+      // ---------- Lab Tests ----------
+      $('labList').innerHTML = labTests.map((l, i) => `<div class="sn-item">
+          <div class="sn-item-top"><h4>${esc(l.name)}</h4><span class="sn-pill">${Math.round((1 - l.price / l.mrp) * 100)}% off</span></div>
+          <div class="sn-meta">${esc(l.info)}</div>
+          <div class="sn-price">${inr(l.price)}<s>${inr(l.mrp)}</s></div>
+          <div class="sn-item-actions"><button class="sn-btn-sm" data-lab="${i}">Book Home Collection</button></div>
+        </div>`).join('');
+      $('labList').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-lab]');
+        if (!b) return;
+        const l = labTests[b.dataset.lab];
+        $('labTicket').innerHTML = `<strong>✅ ${esc(l.name)} booked</strong>
+          <p class="sn-meta" style="margin:0.4rem 0 0">A phlebotomist will visit tomorrow between 7–9 AM. Pay ${inr(l.price)} at collection. Booking LAB-${rand(10000, 99999)}.</p>`;
+        $('labTicket').classList.add('show');
+      });
+
+      // ---------- Early access form ----------
+      $('sunyaForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const fb = $('sunyaFeedback');
+        fb.innerHTML = `<strong>Thank you, ${esc($('sName').value)}!</strong> You're on the Sunya early access list as <strong>${esc($('sRole').value)}</strong>. Our team will contact you before launch.`;
+        fb.classList.add('show');
+        e.target.reset();
+      });
+
+      renderHospitals();
+      renderCart();
+      renderBlood();
+    })();
+  </script>
+</body>
+
+</html>
